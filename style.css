@@ -1,0 +1,141 @@
+
+body {
+  width: 90vw;
+  margin: auto;
+  position: relative;
+  background: #98c8fb url('image/underwater.jpg') no-repeat center fixed;
+  background-size: 100%;
+}
+
+h1{
+    color: rgb(58, 101, 165);
+    font-size: 40px;
+    font-family: monospace;
+    background-color: rgb(157, 217, 255);
+    width:730px;
+    padding: 10px;
+    white-space: normal;
+    position:sticky;
+    top:0;
+  }
+
+.special{
+    text-align: start;
+    color: rgb(10, 10, 150);
+    font-size: 23px;
+    background-color: rgb(93, 141, 190);
+    font-family: monospace
+  }
+  
+  .good{
+    text-align: left;
+    color: #14428c;
+    font-size: 30px;
+    background-color: #5bcaf3;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .text {
+    text-align: left;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: #42485c;
+    background-color: rgb(158, 193, 204);
+}
+
+div {
+  width: 800px;
+  height: 400px;
+  position: relative;
+}
+
+@keyframes mymoveleft {
+  0%   {top: 100px; left: 100px;}
+  25%  {top: 100px; left: 600px;}
+  50%  {top: 600px; left: 600px;}
+  75%  {top: 600px; left: 100px;}
+  100% {top: 100px; left: 100px;}
+}
+
+@keyframes mymoveright {
+  0%   {top: 400px; right: 50px;}
+  25%  {top: 500px; right: -900px;}
+  50%  {top: 700px; right: -900px;}
+  75%  {top: 500px; right: 50px;}
+  100% {top: 400px; right: 50px;}
+}
+
+#div1 {animation: mymoveleft 20s infinite; animation-timing-function: ease-in;}
+#div3 {animation: mymoveleft 20s infinite; animation-timing-function: ease;}
+#div5 {animation: mymoveleft 20s infinite; animation-timing-function: ease-in-out;}
+#div7 {animation: mymoveleft 20s infinite; animation-timing-function: ease-in-out;}
+
+#div2 {animation: mymoveright 12s infinite; animation-timing-function: linear;}
+#div4 {animation: mymoveright 12s infinite; animation-timing-function: ease-in;}
+#div6 {animation: mymoveright 12s infinite; animation-timing-function: ease;}
+#div8 {animation: mymoveright 12s infinite; animation-timing-function: ease-in-out;}
+
+@keyframes myAnimation {
+  from {left: 0px;}
+  to {left: 300px;}
+}
+
+.image1 {
+    opacity: .80;
+    }
+
+.image1:hover {
+    opacity: 0.9;
+}
+
+div.img{
+  margin: 5px;
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+}
+
+.responsive {
+  padding: 0.6px;
+  float: left;
+  width: 30%;
+}
+
+.faq{
+border: #1b33ed solid 3px;
+padding:10px;
+}
+
+.button{
+    border-radius: 50%;
+    background-color: #d0d2ec;
+    color: rgb(18, 39, 179);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+}
+.button-primary {border: 12px solid #1d2591;}
+
+.button-primary:hover {
+    background-color: #4e8fdf;
+    color: rgb(70, 108, 198);
+    cursor: pointer;}
+
+.border{
+        border-style: ridge;
+        border-width: 30px;
+        border-color: rgb(91, 158, 226) rgb(21, 17, 117) darkblue rgb(48, 97, 152);
+        display: inline-block;
+    }
+.padding{
+        padding-top: 0.3em;
+        padding-right: 0.3em;
+        padding-bottom: 0.3em;
+        padding-left: 0.3em;
+        box-sizing: border-box;
+        background-color: rgb(255, 255, 255);
+    }
+
